@@ -1,0 +1,117 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background-color: #ffcc00;
+    color: black;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+}
+.logo span {
+    color: red;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+#btnMain, .btn-kuning {
+    background: #e60000;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #222;
+}
+
+.hero h1 {
+    font-size: 60px;
+    color: #ffcc00;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.content {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.content h2 {
+    color: #ffcc00;
+    margin-bottom: 30px;
+}
+
+.abu { background: #1a1a1a; }
+
+.container-card {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #2b2b2b;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+    padding: 20px;
+    width: 260px;
+}
+
+.card h3 { color: #ffcc00; margin-bottom: 10px; }
+.card p { font-size: 14px; line-height: 1.6; color: #ddd; }
+
+.list-tips {
+    list-style: none;
+    line-height: 2;
+    font-size: 17px;
+}
+
+footer {
+    background: #ffcc00;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
+4. File `script.js`
+function downloadGame() {
+    alert("Terima kasih! Kamu akan diarahkan ke Play Store / App Store.");
+    window.open("https://play.google.com/store/search?q=free+fire&c=apps", "_blank");
+}
+
+document.getElementById("btnMain").addEventListener("click", function() {
+    alert("Selamat bermain! Jangan lupa BOOYAH!");
+});
+
+
